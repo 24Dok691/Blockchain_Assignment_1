@@ -1,0 +1,63 @@
+{
+  "blocks": [
+    {
+      "index": 0,
+      "timestamp": "2026-12-20T16:16:44.640681+00:00",
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "merkle_root": "6733de6d03b0d3a714e3726b3d0634995ac84f47f2bf80328d4a5c5f8c9bf619",
+      "miner": "genesis_artificial",
+      "nonce": 0,
+      "records": [
+        "Genesis block: assisted by Gemini"
+      ],
+      "block_hash": "60f062e7f78e18e77d036b9f13df8cce526eac28a2bef1acede080e132e9f03d"
+    },
+    {
+      "index": 1,
+      "timestamp": "2026-12-20T16:17:55.081853+00:00",
+      "previous_hash": "60f062e7f78e18e77d036b9f13df8cce526eac28a2bef1acede080e132e9f03d",
+      "merkle_root": "fd14c0f9b56fde606bfd3f8056e7ff3fe89006321a99c13be5a68679b3cf3141",
+      "miner": "Miner1_artificial",
+      "nonce": 611,
+      "records": [
+        "reward (generated) -> Miner1_artificial: 50",
+        "10",
+        "5",
+        "2"
+      ],
+      "block_hash": "0021a2d649adf2e87231d07f586a346f2f4f42204493303032fe9ca440f2c35b"
+    },
+    {
+      "index": 2,
+      "timestamp": "2026-12-20T16:32:08.747109+00:00",
+      "previous_hash": "0021a2d649adf2e87231d07f586a346f2f4f42204493303032fe9ca440f2c35b",
+      "merkle_root": "ef7d52b59408653728dcb4f8027dfe98646afaad04943059b462d5eb10f59a3b",
+      "miner": "Miner2_artificial",
+      "nonce": 49,
+      "records": [
+        "reward (generated) -> Miner2_artificial: 50"
+      ],
+      "block_hash": "00ae59045f69909577bb19ec95cbd8cd5bc8f0438a2ee27a8632128cfe18e35a"
+    },
+    {
+      "index": 3,
+      "timestamp": "2026-12-20T16:32:11.991273+00:00",
+      "previous_hash": "00ae59045f69909577bb19ec95cbd8cd5bc8f0438a2ee27a8632128cfe18e35a",
+      "merkle_root": "ef7d52b59408653728dcb4f8027dfe98646afaad04943059b462d5eb10f59a3b",
+      "miner": "Miner2_artificial",
+      "nonce": 713,
+      "records": [
+        "reward (generated) -> Miner2_artificial: 50"
+      ],
+      "block_hash": "00e1fb747a043da9be0811e4fca37cfc6bb8a162503042b1f1656e2f1b4cf3e2"
+    }
+  ],
+  "waiting_records": [
+    "10",
+    "5",
+    "2",
+    "10",
+    "5",
+    "2"
+  ]
+}
